@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.nav{
+    height: 50px;
+    width: 100%;
+    background-color: #161616;
+    display: flex;
+    justify-content:space-around ;
+    align-items: center;
+    color: aliceblue;
+}
+p{
+    font-size: 30px;
+}
+.game-container{
+    width: 100%;
+    height: auto;
+    background-image: url(https://img.freepik.com/free-vector/modern-business-background-with-digital-technology-design_1361-3299.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 100px 0px;
+
+    
+}
+.container{
+    height: 300px;
+    width: 300px;
+    
+    background-color: #696464;
+    display: grid;
+    grid-template-rows: auto auto auto;
+    grid-template-columns: auto auto auto;
+}
+.box{
+    border: 2px solid rgb(22, 9, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    max-width: 100px;
+    max-height: 100px;
+    min-width: 100px;
+    min-height: 100px;
+}
+.box:hover{
+    background-color: #464343;
+}
+
+.know{
+    height: 300px;
+    width: 320px;
+    color: aliceblue;
+    font-size: 30px;
+    padding: 50px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.btn{
+    height: 20%;
+    width: 100%;
+    display: flex;justify-content: center;
+    align-items: center;
+}
+button{
+    background-color: aqua;
+    font-size: 17px;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: normal;
+    
+
+}
+button:hover{
+    transition: 0.1s linear all;
+    background-color: transparent;
+    color: white;
+}
+
+u{
+    font-family: serif;
+}
+#info, #result{
+    color: #a8a3a3;
+}
+
+
+@media only screen and (max-width:615px) {
+    .game-container{
+        padding-top: 20px;
+        background-image: none;
+        background-color: #21113b;
+    }
+    #result{
+        font-size: 20px;
+    }
+    
+}
